@@ -15,8 +15,8 @@ Gruvo plays you 30-second previews of songs you've never heard, with no name or 
 </p>
 
 <p align="center">
-  <a href="docs/video/gruvo-flythrough.mp4"><img src="docs/video/poster.jpg" alt="Watch the Gruvo video: a tabletop fly-through of the app, ending on a big Gruvo record" width="80%"></a><br>
-  <a href="docs/video/gruvo-flythrough.mp4"><b>▶ Watch the 50-second video</b></a> (sound on; songs and artists in it are made up)
+  <a href="https://cdn.jsdelivr.net/gh/oferrind/gruvo@main/docs/video/gruvo-flythrough.mp4"><img src="docs/video/poster.jpg" alt="Watch the Gruvo video: a tabletop fly-through of the app, ending on a big Gruvo record" width="80%"></a><br>
+  <a href="https://cdn.jsdelivr.net/gh/oferrind/gruvo@main/docs/video/gruvo-flythrough.mp4"><b>▶ Watch the 50-second video</b></a> (sound on; songs and artists in it are made up)
 </p>
 
 ## Features
